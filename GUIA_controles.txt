@@ -1,0 +1,108 @@
+FOOTBALL FIGHTERS - CONTROLES (se pueden cambiar en Ajustes)
+
+¿PRIMERA VEZ? Menú principal > TUTORIAL. Ocho capítulos cortos y un partido de práctica.
+Los textos muestran los botones de tu mando o teclado. Si un ejercicio se resiste, pulsa
+Select / Vista (o H en el teclado) para ver cómo se hace. Se puede saltar o repetir todo.
+
+ACCIÓN              PLAYSTATION        XBOX            TECLADO Y RATÓN
+Moverse             Stick izquierdo    Stick izq.      W A S D
+Apuntar             Stick derecho      Stick der.      Cursor
+Disparo             R2 (mantener)      RT (mantener)   Clic izquierdo (mantener)
+Guardia             L2                 LT              Clic derecho
+Puñetazo            R1                 RB              Rueda arriba
+Patada              L1                 LB              Rueda abajo
+Esquiva             X                  A               Espacio
+Elevar balón        Cuadrado           X               F
+Contextual          Círculo            B               E
+Salto               Triángulo          Y               R
+Sprint              L3                 L3              Mayús izquierda
+Cambiar cámara      R3                 R3              Tab
+Pausa               Options            Menú            Esc
+
+SÓLO RATÓN
+El personaje corre hacia el cursor; lejos, esprinta. Clic izquierdo: disparo.
+Clic derecho: guardia. Los dos a la vez: contextual. Rueda: puño y patada.
+Botón central: esquiva; mantenido: salto.
+
+LA PARED
+Si el balón rebota en las tablas o en la valla, puedes rematarlo sin controlarlo: sale con
+más fuerza y más precisión. El aro dorado del suelo marca dónde quedará a tiro.
+Pared y remate    Contextual hacia la tabla. Después apunta a portería, pulsa Disparo y
+                  suelta: el remate espera al balón. No hace falta clavar el momento.
+Por alto          Mantén Contextual hacia la valla. Vuelve por el aire: volea, cabezazo
+                  o chilena.
+Vale cualquier rebote, también el de un rival que despeja.
+
+REMATES ACROBÁTICOS (con el balón por el aire)
+Tijera            Mantén Disparo, salta y suelta en el aire, cerca del balón.
+Palomita          Corre con sprint manteniendo Disparo y suelta un paso antes de llegar.
+Chilena           Balón alto y de espaldas a la portería: mantén Disparo y suelta.
+
+JUEGO AÉREO: LEVÁNTATELA TÚ
+Para una volea    Elevar. El balón sube delante de ti; después, Disparo.
+Para una chilena  Guardia + Elevar, o Elevar con la dirección hacia tu campo. Te la levantas
+                  de espaldas a la portería. Mantén Disparo hasta que remate: el cuerpo se
+                  coloca solo.
+Toques            Elevar otra vez antes de que bote. Con el pie si está baja, con la cabeza
+                  si está alta. Cada toque seguido da más fuerza al remate, hasta cuatro.
+Pase aéreo        Contextual con el balón en el aire, apuntando a un compañero.
+Chilena saltando  Mantén Disparo y salta con el balón por encima. Hay que medir el momento.
+Mientras te la preparas estás de espaldas y sin guardia: un golpe te la quita.
+
+REGATES (con el balón en los pies, pulsa ESQUIVA)
+De lado al rival          Croqueta. Rápida, y esquiva golpes.
+Croqueta y al otro lado   Elástica. La que más engaña.
+Sin dirección             Bicicleta. Barata; pica quien entra corriendo.
+Hacia el rival            Caño. Falla si está en guardia o se mueve de lado.
+Hacia delante, sin nadie  Autopase largo.
+Hacia atrás               Pisada, para salir de la presión.
+Con Guardia + Esquiva     Ruleta. Protege el balón y aguanta golpes leves.
+ELEVAR hacia el rival     Sombrero.
+Quien pica se queda vendido un momento: ni roba ni acierta. Pica quien golpea o entra
+corriendo; quien espera o está en guardia, no. Repetir el mismo regate deja de funcionar.
+
+EN EQUIPO (2 contra 2 y 3 contra 3)
+Pase              Contextual hacia un compañero. Mantener: por alto.
+                  Si no tocas el stick, quien recibe sale a por el balón.
+Pedir el balón    Contextual, sin balón y sin rivales cerca.
+Cambiar jugador   Elevar, lejos del balón. Apunta para elegir a quién.
+                  Al pasar o recuperar, el cambio es automático.
+En la pantalla "Partido" pon a cada mando en BRASA o en MAREA, y elige:
+  Control: Todo el equipo     Vas cambiando entre los luchadores de tu equipo.
+  Control: Luchador fijo      Cada persona lleva siempre al mismo.
+Dos o más personas pueden ir en el mismo equipo. Los puestos libres los lleva la IA.
+
+LO QUE CAMBIA SEGÚN EL MOMENTO
+Disparo     Balón raso: tiro. A media altura: volea. Alto: cabezazo.
+            En salto, en carrera o de espaldas: ver REMATES ACROBÁTICOS.
+            Mueve el stick de lado al golpear para darle efecto.
+Patada      Quieto: middle. Mantener: high kick. Hacia el rival: teep.
+            Hacia atrás: giro. Con guardia: low kick (la mejor para robar).
+            En carrera: side kick. En el aire: patada en salto.
+            Si el balón está a media altura, le das al balón.
+Puñetazo    Pulsa seguido para encadenar. Con guardia, al cuerpo.
+Contextual  Con balón: pase (mantener, elevado). Sin balón: empujón.
+            En carrera: carga de hombro o barrido.
+            Con guardia y cerca del rival: agarre.
+Guardia     Justo antes del golpe: parry. Con balón: lo protege.
+            Mientras cargas un golpe: amago.
+
+AGARRE
+Si agarras: patada = rodillazo, contextual = proyección.
+Si te agarran: pulsa deprisa; la esquiva cuenta más.
+
+CÍRCULOS DEL SUELO
+Tu equipo los lleva siempre. Del rival, sólo quien tiene el balón.
+Si jugáis unos contra otros en la misma pantalla: vuestros luchadores y quien lo tenga.
+
+CINCO CONSEJOS
+1. La barra de equilibrio decide los derribos. Baja la del rival y luego remata.
+2. Tírate un autopase contra la valla cuando te cierren el paso.
+3. Fallar una patada grande te deja vendido. El jab nunca es mala idea.
+4. A quien te espera quieto no le engañas: pásala, cambia de lado o hazle picar antes.
+5. ¿Portería tapada? Pásatela contra la tabla y remata el rebote.
+
+TORNEO
+Menú principal > TORNEO. Elige 4 u 8 equipos, formato y nivel, y pon a cada persona en un
+equipo; podéis ir juntos o en equipos distintos. Antes de cada partido se ve el cuadro.
+Los partidos entre equipos de la IA se resuelven solos. Si hay empate, gol de oro.
