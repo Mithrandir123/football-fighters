@@ -1,0 +1,59 @@
+FOOTBALL FIGHTERS - JUGAR EN LÍNEA
+
+Una persona crea la sala (anfitrión) y las demás se unen: hasta 6 personas en 3 contra 3.
+En un mismo PC pueden jugar varias; por ejemplo, dos en tu casa contra dos en otra.
+Lo mejor es que todos tengáis la misma versión. La 1.6 también conecta con la 1.5.
+
+A) EN LA MISMA CASA (misma red)
+1. Anfitrión: En línea > Crear sala. Apunta la dirección "Red local" (tipo 192.168.x.x).
+2. Los demás: En línea > Dirección del anfitrión, escribidla, y Unirse.
+3. En la sala, el anfitrión elige formato, control, cancha, duración y nivel de la IA.
+4. Cada persona pone sus mandos en BRASA o en MAREA.
+5. Todos marcáis LISTO. Los puestos libres los lleva la IA.
+
+B) POR INTERNET, CON TAILSCALE (recomendado, gratis para uso personal, sin tocar el router)
+Tailscale crea una red privada entre vuestros PC.
+1. Todos: instalad Tailscale desde tailscale.com e iniciad sesión.
+2. Tenéis que ver el PC del anfitrión: usad la misma red de Tailscale o que el anfitrión
+   comparta su equipo desde el panel de administración (opción "Share").
+3. Anfitrión: Crear sala. Aparecerá una dirección "Tailscale" que empieza por 100.
+4. Los demás: escribid esa dirección y Unirse.
+
+REY DE LA PISTA
+1. El anfitrión, en la sala, cambia "Modo" a Rey de la pista. Funciona mejor con 3 o más
+   personas; en 1 contra 1 caben 6, cada una por su cuenta.
+2. "Se corona con": cuántas victorias seguidas dan el título (3, 5 o 7), o Sin fin.
+3. Elegid equipo. Quienes elijan el mismo juegan juntos (en 2 contra 2 o 3 contra 3).
+4. Todos LISTO: se sortea el orden. LISTO otra vez: a jugar.
+5. Quien gana se queda, de naranja. Quien pierde va al final de la cola y entra la
+   siguiente persona. Mientras esperas, ves el partido en directo.
+6. Entre partidos hay 20 segundos: si alguien no marca LISTO, se empieza igual.
+Con sólo dos personas es revancha continua con la cuenta de victorias. Para que entre alguien
+nuevo, el anfitrión tiene que volver a la sala (la cuenta empieza de cero).
+
+TORNEO EN LÍNEA
+1. El anfitrión, en la sala, cambia "Modo" a Torneo de 4 o Torneo de 8.
+2. Cada persona elige equipo. Quienes elijan el mismo juegan juntos.
+3. Todos LISTO: se sortea el cuadro. LISTO otra vez: empieza el primer partido.
+4. Cuando juegan otros, lo ves en directo. Tras cada partido, LISTO para seguir.
+Con el torneo empezado no puede entrar nadie nuevo. Si alguien se va, la IA lleva a su equipo.
+
+CORTAFUEGOS
+La primera vez que crees una sala, Windows preguntará si permites a Football Fighters comunicarse.
+El anfitrión debe aceptar en redes privadas. El juego no cambia nada por su cuenta.
+
+DETALLES
+- Puerto: UDP 7777. Se puede cambiar, pero debe ser el mismo en todos.
+- Clave de sala: opcional. Si la pones, los demás tienen que escribirla igual.
+- Que haga de anfitrión quien tenga mejor conexión (mejor por cable).
+- Tras el partido podéis pedir revancha sin volver a conectar.
+- Si alguien se va o se le corta la conexión en 2 contra 2 o 3 contra 3, la IA ocupa su
+  sitio y el partido sigue. Un corte brusco se detecta en unos 4 segundos.
+- Quien vuelve a la sala a mitad de partido puede entrar en el siguiente marcando LISTO.
+- En 1 contra 1, si uno se va, el otro vuelve a la sala.
+- Si se va el anfitrión, el partido termina para todos.
+
+SI NO CONECTA
+"No hay respuesta": revisa dirección y puerto, que la sala siga abierta y el cortafuegos.
+"Versiones distintas": descargad todos la última versión desde el menú principal.
+"Clave incorrecta": escribid la misma, respetando mayúsculas.
